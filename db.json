@@ -1,0 +1,971 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Nike Air Zoom",
+      "price": 2999,
+      "category": "Running",
+      "brand": "Nike",
+      "stock": 10,
+      "rating": 4.5,
+      "image": "/images/shoe1.webp"
+    },
+    {
+      "id": "2",
+      "name": "Adidas Ultraboost",
+      "price": 3999,
+      "category": "Training",
+      "brand": "Adidas",
+      "stock": 8,
+      "rating": 4.4,
+      "image": "/images/shoe2.webp"
+    },
+    {
+      "id": "3",
+      "name": "Puma Velocity Nitro",
+      "price": 4599,
+      "category": "Running",
+      "brand": "Puma",
+      "stock": 12,
+      "rating": 4.3,
+      "image": "/images/shoe3.webp"
+    },
+    {
+      "id": "4",
+      "name": "Under Armour Charged",
+      "price": 5599,
+      "category": "Training",
+      "brand": "Under Armour",
+      "stock": 6,
+      "rating": 4.6,
+      "image": "/images/shoe4.webp"
+    },
+    {
+      "id": "5",
+      "name": "Reebok Nano X3",
+      "price": 4899,
+      "category": "Training",
+      "brand": "Reebok",
+      "stock": 9,
+      "rating": 4.2,
+      "image": "/images/shoe5.webp"
+    },
+    {
+      "id": "6",
+      "name": "Asics Gel Kayano",
+      "price": 6999,
+      "category": "Running",
+      "brand": "Asics",
+      "stock": 7,
+      "rating": 4.8,
+      "image": "/images/shoe6.webp"
+    },
+    {
+      "id": "7",
+      "name": "New Balance 1080",
+      "price": 6499,
+      "category": "Running",
+      "brand": "New Balance",
+      "stock": 11,
+      "rating": 4.5,
+      "image": "/images/shoe7.webp"
+    },
+    {
+      "id": "8",
+      "name": "Nike Pegasus 40",
+      "price": 7299,
+      "category": "Running",
+      "brand": "Nike",
+      "stock": 10,
+      "rating": 4.7,
+      "image": "/images/shoe8.webp"
+    },
+    {
+      "id": "9",
+      "name": "Adidas RunFalcon",
+      "price": 3499,
+      "category": "Casual",
+      "brand": "Adidas",
+      "stock": 15,
+      "rating": 4.1,
+      "image": "/images/shoe9.webp"
+    },
+    {
+      "id": "10",
+      "name": "Puma Deviate Nitro",
+      "price": 7999,
+      "category": "Running",
+      "brand": "Puma",
+      "stock": 5,
+      "rating": 4.6,
+      "image": "/images/shoe10.webp"
+    },
+    {
+      "id": "11",
+      "name": "Nike Metcon 9",
+      "price": 6899,
+      "category": "Training",
+      "brand": "Nike",
+      "stock": 8,
+      "rating": 4.4,
+      "image": "/images/shoe11.webp"
+    },
+    {
+      "id": "12",
+      "name": "Adidas Harden Vol 7",
+      "price": 8999,
+      "category": "Basketball",
+      "brand": "Adidas",
+      "stock": 4,
+      "rating": 4.7,
+      "image": "/images/shoe12.webp"
+    },
+    {
+      "id": "13",
+      "name": "Under Armour Curry Flow",
+      "price": 9499,
+      "category": "Basketball",
+      "brand": "Under Armour",
+      "stock": 6,
+      "rating": 4.8,
+      "image": "/images/shoe13.webp"
+    },
+    {
+      "id": "14",
+      "name": "Nike Phantom GX",
+      "price": 9999,
+      "category": "Football",
+      "brand": "Nike",
+      "stock": 5,
+      "rating": 4.9,
+      "image": "/images/shoe14.jpg"
+    },
+    {
+      "id": "15",
+      "name": "Adidas Predator Edge",
+      "price": 8799,
+      "category": "Football",
+      "brand": "Adidas",
+      "stock": 7,
+      "rating": 4.5,
+      "image": "/images/shoe15.webp"
+    },
+    {
+      "id": "16",
+      "name": "Puma Future Ultimate",
+      "price": 8199,
+      "category": "Football",
+      "brand": "Puma",
+      "stock": 9,
+      "rating": 4.4,
+      "image": "/images/shoe16.jpg"
+    },
+    {
+      "id": "17",
+      "name": "Reebok Classic Leather",
+      "price": 4299,
+      "category": "Casual",
+      "brand": "Reebok",
+      "stock": 14,
+      "rating": 4.2,
+      "image": "/images/shoe17.jpg"
+    },
+    {
+      "id": "18",
+      "name": "New Balance 550",
+      "price": 5999,
+      "category": "Casual",
+      "brand": "New Balance",
+      "stock": 13,
+      "rating": 4.5,
+      "image": "/images/shoe18.webp"
+    }
+  ],
+  "users": [
+    {
+      "name": "Boobathi",
+      "email": "boobathiraj21@gmail.com",
+      "password": "12345678",
+      "id": "c96ZibnBDgQ"
+    },
+    {
+      "name": "jeeva",
+      "email": "jeevabscit@gmail.com",
+      "password": "12345678",
+      "id": "9ZL4qUroURg"
+    },
+    {
+      "name": "santhosh",
+      "email": "santhosh@gmail.com",
+      "password": "12345678",
+      "id": "eawfOFURd3I"
+    },
+    {
+      "name": "preetha",
+      "email": "preetha@gmail.com",
+      "password": "12345678",
+      "id": "h7kCFSkmZwA"
+    },
+    {
+      "name": "Sanjeevi",
+      "email": "sanjeevi@gmail.com",
+      "password": "12345678",
+      "id": "wFD-Kn8Nla4"
+    },
+    {
+      "name": "Anees",
+      "email": "aneesh@gmail.com",
+      "password": "12345678",
+      "id": "emadZdzM2BA"
+    },
+    {
+      "name": "Rayees",
+      "email": "rayees@gmail.com",
+      "password": "12345678",
+      "id": "4iMo60Xm9eg"
+    },
+    {
+      "name": "shiffin",
+      "email": "shiffin@gmail.com",
+      "password": "12345678",
+      "id": "HjINMujI9MI"
+    },
+    {
+      "name": "Safa",
+      "email": "safa@gmail.com",
+      "password": "12345678",
+      "id": "wEJwp7iHpTw"
+    },
+    {
+      "name": "Ahsana",
+      "email": "ahsana@gmail.com",
+      "password": "12345678",
+      "id": "lBcJi50GckQ"
+    },
+    {
+      "name": "Alisha",
+      "email": "alisha@gmail.com",
+      "password": "12345678",
+      "id": "NBdcxYJ28wU"
+    },
+    {
+      "name": "Snehul",
+      "email": "snehul@gmail.com",
+      "password": "12345678",
+      "id": "Vskf2nC3Yjo"
+    },
+    {
+      "name": "rahul",
+      "email": "rahul@gmail.com",
+      "password": "12345678",
+      "id": "dihUFqBqJwE"
+    }
+  ],
+  "cart": [
+    {
+      "userId": "emadZdzM2BA",
+      "productId": "3",
+      "name": "Puma Velocity Nitro",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "price": 4599,
+      "quantity": 1,
+      "id": "9WmhA_cMvbc"
+    },
+    {
+      "userId": "emadZdzM2BA",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "price": 3999,
+      "quantity": 1,
+      "id": "2UXeVuBU-Ko"
+    },
+    {
+      "userId": "wEJwp7iHpTw",
+      "productId": "3",
+      "name": "Puma Velocity Nitro",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "price": 4599,
+      "quantity": 1,
+      "id": "SenWBq1dgtw"
+    },
+    {
+      "userId": "wEJwp7iHpTw",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "price": 3999,
+      "quantity": 1,
+      "id": "I1v1rfbPGUI"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "images/shoe2.jpg",
+      "price": 3999,
+      "quantity": 1,
+      "id": "dgxy4yMMYbY"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "productId": "3",
+      "name": "Puma Velocity Nitro",
+      "image": "images/shoe3.jpg",
+      "price": 4599,
+      "quantity": 1,
+      "id": "1vs173NWBUA"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "productId": "3",
+      "name": "Puma Velocity Nitro",
+      "image": "/images/shoe3.webp",
+      "price": 4599,
+      "quantity": 1,
+      "id": "pxronFYDF3E"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "quantity": 1,
+      "id": "RO0T00eI5NM"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "quantity": 1,
+      "id": "8byV4FzEhSs"
+    },
+    {
+      "userId": "h7kCFSkmZwA",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "quantity": 1,
+      "id": "ROTnhSML1rk"
+    },
+    {
+      "userId": "emadZdzM2BA",
+      "productId": "17",
+      "name": "Reebok Classic Leather",
+      "image": "/images/shoe17.jpg",
+      "price": 4299,
+      "quantity": 1,
+      "id": "uQMjdSp8yMc"
+    },
+    {
+      "userId": "emadZdzM2BA",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "quantity": 1,
+      "id": "VwudQyQQ6qk"
+    }
+  ],
+  "wishlist": [
+    {
+      "userId": "wFD-Kn8Nla4",
+      "productId": "1",
+      "name": "Nike Air Zoom",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "price": 2999,
+      "category": "Running",
+      "id": "5U6N6YqPxEU"
+    },
+    {
+      "userId": "emadZdzM2BA",
+      "productId": "1",
+      "name": "Nike Air Zoom",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "price": 2999,
+      "category": "Running",
+      "id": "fBmF99Q6q58"
+    },
+    {
+      "userId": "wEJwp7iHpTw",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "price": 3999,
+      "category": "Training",
+      "id": "wvp2nsLkZ3o"
+    },
+    {
+      "userId": "wEJwp7iHpTw",
+      "productId": "3",
+      "name": "Puma Velocity Nitro",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+      "price": 4599,
+      "category": "Running",
+      "id": "0Gc-L2OBxwI"
+    },
+    {
+      "userId": "NBdcxYJ28wU",
+      "productId": "1",
+      "name": "Nike Air Zoom",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "price": 2999,
+      "category": "Running",
+      "id": "QBDg6TG6N4U"
+    },
+    {
+      "userId": "NBdcxYJ28wU",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+      "price": 3999,
+      "category": "Training",
+      "id": "B2z6716Pf7s"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "productId": "1",
+      "name": "Nike Air Zoom",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "price": 2999,
+      "category": "Running",
+      "id": "EKvn3PCpJN4"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "productId": "1",
+      "name": "Nike Air Zoom",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "price": 2999,
+      "category": "Running",
+      "id": "TwLzM7kd5nE"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "images/shoe2.jpg",
+      "price": 3999,
+      "category": "Training",
+      "id": "ZHZmrU_pBko"
+    },
+    {
+      "userId": "wFD-Kn8Nla4",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "category": "Training",
+      "id": "l0WImQlWSb0"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "category": "Training",
+      "id": "Fk5ZBII2lK8"
+    },
+    {
+      "userId": "h7kCFSkmZwA",
+      "productId": "2",
+      "name": "Adidas Ultraboost",
+      "image": "/images/shoe2.webp",
+      "price": 3999,
+      "category": "Training",
+      "id": "8L3kvGTQoiQ"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "c96ZibnBDgQ",
+      "customerName": "Boobathi",
+      "items": [
+        {
+          "id": "3",
+          "name": "Puma Velocity Nitro",
+          "price": 4599,
+          "category": "Running",
+          "brand": "Puma",
+          "stock": 8,
+          "rating": 4.2,
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 9198,
+      "orderDate": "13/5/2026",
+      "id": "en3faYqrtxI"
+    },
+    {
+      "userId": "c96ZibnBDgQ",
+      "customerName": "Boobathi",
+      "items": [],
+      "totalPrice": 0,
+      "orderDate": "13/5/2026",
+      "id": "6tItgbF3AM0"
+    },
+    {
+      "userId": "c96ZibnBDgQ",
+      "customerName": "Boobathi",
+      "items": [
+        {
+          "id": "2",
+          "name": "Adidas Ultraboost",
+          "price": 3999,
+          "category": "Training",
+          "brand": "Adidas",
+          "stock": 8,
+          "rating": 4.4,
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 3999,
+      "orderDate": "13/5/2026",
+      "id": "ExUylgzSgGc"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "customerName": "jeeva",
+      "items": [
+        {
+          "id": "3",
+          "name": "Puma Velocity Nitro",
+          "price": 4599,
+          "category": "Running",
+          "brand": "Puma",
+          "stock": 12,
+          "rating": 4.3,
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 4599,
+      "orderDate": "14/5/2026",
+      "id": "NGBF_Z-_zo0"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "customerName": "jeeva",
+      "items": [
+        {
+          "id": "2",
+          "name": "Adidas Ultraboost",
+          "price": 3999,
+          "category": "Training",
+          "brand": "Adidas",
+          "stock": 8,
+          "rating": 4.4,
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 3999,
+      "orderDate": "14/5/2026",
+      "id": "HM7Q_ct3DEc"
+    },
+    {
+      "userId": "wFD-Kn8Nla4",
+      "customerName": "Sanjeevi",
+      "items": [
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "5",
+          "name": "Reebok Nano X3",
+          "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
+          "price": 4899,
+          "quantity": 1,
+          "id": "iHXwYj8q6pA"
+        },
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "uW9T-gup-lU"
+        }
+      ],
+      "totalPrice": 8898,
+      "orderDate": "16/5/2026",
+      "id": "Ek_vKLzpwRM"
+    },
+    {
+      "userId": "emadZdzM2BA",
+      "customerName": "Anees",
+      "items": [
+        {
+          "userId": "emadZdzM2BA",
+          "productId": "1",
+          "name": "Nike Air Zoom",
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+          "price": 2999,
+          "quantity": 1,
+          "id": "erP-qxmqG2c"
+        },
+        {
+          "userId": "emadZdzM2BA",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "price": 4599,
+          "quantity": 1,
+          "id": "jiRRSCCkr7E"
+        },
+        {
+          "userId": "emadZdzM2BA",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "price": 4599,
+          "quantity": 1,
+          "id": "9WmhA_cMvbc"
+        },
+        {
+          "userId": "emadZdzM2BA",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "2UXeVuBU-Ko"
+        }
+      ],
+      "totalPrice": 16196,
+      "orderDate": "19/5/2026",
+      "id": "EECpws3ef-g"
+    },
+    {
+      "userId": "lBcJi50GckQ",
+      "customerName": "Ahsana",
+      "items": [
+        {
+          "userId": "lBcJi50GckQ",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "Sz25cMPmnrU"
+        },
+        {
+          "userId": "lBcJi50GckQ",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "price": 4599,
+          "quantity": 1,
+          "id": "CBjgoo8908k"
+        },
+        {
+          "userId": "lBcJi50GckQ",
+          "productId": "5",
+          "name": "Reebok Nano X3",
+          "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
+          "price": 4899,
+          "quantity": 1,
+          "id": "9T2PRS8v5wk"
+        },
+        {
+          "userId": "lBcJi50GckQ",
+          "productId": "4",
+          "name": "Under Armour Charged",
+          "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2",
+          "price": 5599,
+          "quantity": 1,
+          "id": "XXBY0mdKLq4"
+        }
+      ],
+      "totalPrice": 19096,
+      "orderDate": "19/5/2026",
+      "id": "0C_5rYYDnjA"
+    },
+    {
+      "userId": "lBcJi50GckQ",
+      "customerDetails": {
+        "fullName": "Ahsana",
+        "phone": "9074681879",
+        "address": "Payyoli",
+        "street": "abc street",
+        "city": "Kozhikode",
+        "pincode": "673522",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "lBcJi50GckQ",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "Sz25cMPmnrU"
+        }
+      ],
+      "totalPrice": 3999,
+      "orderDate": "19/5/2026",
+      "status": "Order Placed",
+      "id": "uvU8Oj3_Vvs"
+    },
+    {
+      "userId": "NBdcxYJ28wU",
+      "customerDetails": {
+        "fullName": "Alisha",
+        "phone": "9526371538",
+        "address": "kerala",
+        "street": "abc street",
+        "city": "Kozhikode",
+        "pincode": "612456",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "NBdcxYJ28wU",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "T_DtzBF46vo"
+        },
+        {
+          "userId": "NBdcxYJ28wU",
+          "productId": "1",
+          "name": "Nike Air Zoom",
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+          "price": 2999,
+          "quantity": 1,
+          "id": "hpVJHL4bvqU"
+        }
+      ],
+      "totalPrice": 6998,
+      "orderDate": "19/5/2026",
+      "status": "Order Placed",
+      "id": "WWPmJtisasc"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "customerDetails": {
+        "fullName": "santhosh",
+        "phone": "7548875160",
+        "address": "Ponnanda Goundanur",
+        "street": "North Street",
+        "city": "Pollachi",
+        "pincode": "642123",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "eawfOFURd3I",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "17RT7YrDIJU"
+        },
+        {
+          "userId": "eawfOFURd3I",
+          "productId": "1",
+          "name": "Nike Air Zoom",
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+          "price": 2999,
+          "quantity": 1,
+          "id": "YFycmkafs38"
+        }
+      ],
+      "totalPrice": 6998,
+      "orderDate": "19/5/2026",
+      "status": "Order Placed",
+      "id": "bEUIxIoVHOQ"
+    },
+    {
+      "userId": "Vskf2nC3Yjo",
+      "customerDetails": {
+        "fullName": "Snehul",
+        "phone": "8113858237",
+        "address": "kerala",
+        "street": "abc street",
+        "city": "Kozhikode",
+        "pincode": "612456",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "Vskf2nC3Yjo",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "PbZiNroSYF4"
+        }
+      ],
+      "totalPrice": 3999,
+      "orderDate": "19/5/2026",
+      "status": "Order Placed",
+      "id": "rEjK8DHT_Ok"
+    },
+    {
+      "userId": "9ZL4qUroURg",
+      "customerDetails": {
+        "fullName": "jeeva",
+        "phone": "7010509607",
+        "address": "Pazhaiyur",
+        "street": "abc street",
+        "city": "Pollachi",
+        "pincode": "642124",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "9ZL4qUroURg",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "price": 4599,
+          "quantity": 1,
+          "id": "gdYu1DMLSMg"
+        }
+      ],
+      "totalPrice": 4599,
+      "orderDate": "19/5/2026",
+      "status": "Order Placed",
+      "id": "EsuiUlIFX2U"
+    },
+    {
+      "userId": "wFD-Kn8Nla4",
+      "customerDetails": {
+        "fullName": "Sanjeevi",
+        "phone": "789898464",
+        "address": "Pazhaiyur",
+        "street": "abc street",
+        "city": "Pollachi",
+        "pincode": "642124",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772",
+          "price": 4599,
+          "quantity": 1,
+          "id": "u-QfXAdK17I"
+        },
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "1",
+          "name": "Nike Air Zoom",
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+          "price": 2999,
+          "quantity": 1,
+          "id": "JWqQIP6H75g"
+        },
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "2",
+          "name": "Adidas Ultraboost",
+          "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519",
+          "price": 3999,
+          "quantity": 1,
+          "id": "b9kRp4Z3Doo"
+        },
+        {
+          "userId": "wFD-Kn8Nla4",
+          "productId": "9",
+          "name": "Adidas RunFalcon",
+          "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5",
+          "price": 3499,
+          "quantity": 1,
+          "id": "0zRfNWpgZvM"
+        }
+      ],
+      "totalPrice": 15096,
+      "orderDate": "21/5/2026",
+      "status": "Order Placed",
+      "id": "18YPQCEGu5E"
+    },
+    {
+      "userId": "eawfOFURd3I",
+      "customerDetails": {
+        "fullName": "santhosh",
+        "phone": "9074681879",
+        "address": "Pazhaiyur",
+        "street": "abc street",
+        "city": "Pollachi",
+        "pincode": "642124",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "eawfOFURd3I",
+          "productId": "3",
+          "name": "Puma Velocity Nitro",
+          "image": "/images/shoe3.webp",
+          "price": 4599,
+          "quantity": 1,
+          "id": "fEoofGe1VGA"
+        },
+        {
+          "userId": "eawfOFURd3I",
+          "productId": "6",
+          "name": "Asics Gel Kayano",
+          "image": "/images/shoe6.webp",
+          "price": 6999,
+          "quantity": 1,
+          "id": "Zd7lM-i1c9w"
+        }
+      ],
+      "totalPrice": 11598,
+      "orderDate": "21/5/2026",
+      "status": "Order Placed",
+      "id": "fVv-XJRu2ww"
+    },
+    {
+      "userId": "dihUFqBqJwE",
+      "customerDetails": {
+        "fullName": "rahul",
+        "phone": "7894561289",
+        "address": "Pazhaiyur",
+        "street": "abc street",
+        "city": "Pollachi",
+        "pincode": "642124",
+        "paymentMethod": "Cash on Delivery"
+      },
+      "items": [
+        {
+          "userId": "dihUFqBqJwE",
+          "productId": "13",
+          "name": "Under Armour Curry Flow",
+          "image": "/images/shoe13.webp",
+          "price": 9499,
+          "quantity": 1,
+          "id": "YoxmwUHE7lw"
+        },
+        {
+          "userId": "dihUFqBqJwE",
+          "productId": "15",
+          "name": "Adidas Predator Edge",
+          "image": "/images/shoe15.webp",
+          "price": 8799,
+          "quantity": 3,
+          "id": "1RkX3WlqsEo"
+        }
+      ],
+      "totalPrice": 35896,
+      "orderDate": "24/5/2026",
+      "status": "Order Placed",
+      "id": "pHw4T_67QBI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
